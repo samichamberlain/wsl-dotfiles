@@ -21,9 +21,8 @@ function cfg
 	source ~/.config/fish/config.fish
 end
 
-function toms
-	cd /home/samichamberlain/Projects/toms
-	deno task dev
+function install-deps
+  sudo apt install $(cat ~/.local/share/chezmoi/pkglist)
 end
 
 fish_add_path -g "/mnt/c/Users/sami.chamberlain/AppData/Local/Programs/Microsoft VS Code/bin"
